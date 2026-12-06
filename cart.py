@@ -22,3 +22,4 @@ def cheapest_price(prices):
 
 def free_shipping(total, limit):
     return total >= limit
+
