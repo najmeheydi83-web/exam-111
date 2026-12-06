@@ -2,7 +2,7 @@
 
 
 def add_item(cart, name, qty=1):
-    cart[name] = cart.get(name, 0) + qty
+    cart[name] = cart.get(name, 0) + max(qty, 0)
     return cart
 
 
